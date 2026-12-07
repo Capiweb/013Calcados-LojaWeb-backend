@@ -1,0 +1,14 @@
+/* HeaderMobile styles */
+.header-mobile-promo {
+  background-color: var(--primary-550, #f97316);
+  color: white;
+}
+
+.header-mobile-badge {
+  background-color: var(--primary-550, #f97316);
+  color: white;
+}
+
+.header-mobile-nav {
+  border-top-color: var(--primary-100, #fed7aa);
+}
