@@ -1,0 +1,37 @@
+{
+  "corPrimaria": "#000000",
+  "corSecundaria": "#8B5CF6",
+  "aplicacao": {
+    "nome": "013 Calçados",
+    "slogan": "013 Calçados — Loja de Tênis",
+    "descricao": "013 Calçados — Loja online especializada em tênis, encontre modelos masculinos, femininos e infantis das melhores marcas com promoções, frete e pagamento via Pix.",
+    "descricaoBreve": "013 Calçados — Loja online especializada em tênis. Ofertas, lançamentos e frete para todo o Brasil.",
+    "url": "https://example.com",
+    "logo": "/Logo.svg",
+    "idioma": "pt_BR",
+    "boasVindas": "Seja bem-vindo! Boas compras na 013 Calçados.",
+    "palavrasChave": [
+      "013 Calçados",
+      "tênis",
+      "loja de tênis",
+      "tênis masculino",
+      "tênis feminino",
+      "promoção",
+      "frete gratis",
+      "Pix",
+      "sneakers"
+    ]
+  },
+  "marcas": [
+    { "id": "1",  "nome": "Nike",       "logo": "/Logo_NIKE.svg" },
+    { "id": "7",  "nome": "Adidas",     "logo": "/Adidas_logo.png" },
+    { "id": "8",  "nome": "New Balance","logo": "/new_balance_sem_fundo.png" },
+    { "id": "9",  "nome": "Oakley",     "logo": "/oakley.png" },
+    { "id": "10", "nome": "Mizuno",     "logo": "/MIZUNO_logo.svg.png" },
+    { "id": "11", "nome": "Puma",       "logo": "/puma.logo.png" },
+    { "id": "12", "nome": "Lacoste",    "logo": "/lacoste.png" },
+    { "id": "13", "nome": "Vans",       "logo": "/vans-logo.png" },
+    { "id": "14", "nome": "Hugo Boss",  "logo": "/hugo.png" }
+  ]
+}
+

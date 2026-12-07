@@ -8,9 +8,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon src/index.js",
     "build": "npx prisma@6.16.2 generate",
-    "start": "node index.js",
-    "render-start": "npx prisma@6.16.2 migrate deploy && node index.js",
-    "postinstall": "npx prisma@6.16.2 generate"
+    "start": "node scripts/start.mjs",
+    "render-start": "npx prisma@6.16.2 migrate deploy && node scripts/start.mjs",
+    "postinstall": "npx prisma@6.16.2 generate && node scripts/build-frontend.mjs",
+    "start:backend": "node index.js",
+    "build:frontend": "BUILD_FRONTEND=true node scripts/build-frontend.mjs"
   },
   "repository": {
     "type": "git",

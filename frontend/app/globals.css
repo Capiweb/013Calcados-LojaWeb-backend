@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* ============================================================
+   🎨 CORES DA MARCA
+   Edite APENAS: lib/brand-colors.json
+   As cores primary/secondary são carregadas automaticamente
+   pelo tailwind.config.cjs — não há hex hardcoded aqui.
+   ============================================================ */
+@config "../tailwind.config.cjs";
+
+/* Tailwind v4: explicitly use .dark class (not prefers-color-scheme) */
+@variant dark (&:where(.dark, .dark *));
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@font-face {
+  font-family: "Petra";
+  src: url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap");
+}
+
+body {
+  background: #ffffff;
+  color: #171717;
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+}
+
+.dark body {
+  background: #111111;
+  color: #f5f5f5;
+}
+
+.dark .skeleton {
+  background: linear-gradient(90deg, #1f2937 0%, #374151 50%, #1f2937 100%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+.btn-primary {
+  background: var(--color-primary-500);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f3f4f6 0%, #e5e7eb 50%, #f3f4f6 100%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+/* Prevent horizontal scrollbars caused by full-bleed elements */
+html,
+body,
+#__next {
+  overflow-x: hidden;
+}
+
+/* Utility to hide native scrollbars while keeping scroll behavior */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+/* Make box-sizing predictable and prevent elements from exceeding viewport */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Ensure media and svgs don't force horizontal overflow */
+img,
+picture,
+video,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Títulos e links com Poppins */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+}
+
+/* Petra para elementos especiais */
+
+/* Parágrafos e texto normal com Roboto */
+p,
+span,
+div,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+}
+
+/* Remove scroll lateral (overflow-x) na aplicação */
+html,
+body,
+#__next {
+  overflow-x: hidden;
+}

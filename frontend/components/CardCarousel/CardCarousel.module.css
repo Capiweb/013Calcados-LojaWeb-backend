@@ -1,0 +1,62 @@
+.carouselWrapper {
+  width: 70%;
+  overflow: hidden;
+  position: relative;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 1) 15%,
+    rgba(0, 0, 0, 1) 85%,
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 1) 15%,
+    rgba(0, 0, 0, 1) 85%,
+    transparent 100%
+  );
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  flex-wrap: nowrap;
+
+  /* animação contínua (reduzida para evitar overflow em telas pequenas) */
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 320px) {
+  .carouselWrapper {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .carouselWrapper {
+    width: 80%;
+  }
+}
+@media (max-width: 885px) {
+  .carouselWrapper {
+    width: 55%;
+  }
+}
